@@ -43,7 +43,7 @@ return {
       events = { "BufWritePost", "BufReadPost", "InsertLeave" },
       linters_by_ft = {
         -- lua = { "luacheck" },
-        markdown = { "vale" },
+        -- markdown = { "vale" },
         puppet = { "puppet-lint" },
         sh = { "shellcheck" },
       },
